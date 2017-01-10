@@ -9,12 +9,12 @@
 
 **Advantages**
 * Supports most of the common file formats
-* Well tested framwork which is used in multiple productive application
+* Well tested framework which is used in multiple productive applications
 * Good SDK documentation with examples
-* Better performance
+* Adoption: Better performance
 
 **Disadvantages**
-* Dependecies to the V8 JavaScript Engine
+* Dependencies to the V8 JavaScript Engine
 
 ## Option 2: Implementation with Node.js (Javascript/Typescript)
 
@@ -27,4 +27,4 @@
 
 **Disadvantages**
 * Requires know how about each file type specific xmp implementation
-* Worse performance
+* Adoption : Worse performance
