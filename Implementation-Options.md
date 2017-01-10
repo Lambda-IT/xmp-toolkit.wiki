@@ -1,4 +1,4 @@
-# Implementation
+# Implementation Options
 
 ## Option 1: Node.js Wrapper for Adobe XMP SDK
 
