@@ -1,7 +1,7 @@
 Development environment Setup
 
-* 1. Install node-gyp: `npm install node-gyp -g`
-* 2. Add binding.gyp file. See example:
+1. Install node-gyp: `npm install node-gyp -g`
+2. Add binding.gyp file. See example:
 
    `{`
   `"targets": [`
