@@ -2,6 +2,8 @@
 ## Links
 https://www.adobe.com/devnet/xmp.html
 ## Build
+Helpfile: XMPProgrammersGuide.pdf
+
 ### Windows
 1. Download Cmake (https://cmake.org/files/v3.5/cmake-3.5.2-win32-x86.zip)
 
