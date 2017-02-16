@@ -11,3 +11,5 @@ Development environment Setup
     `}`
   `]`
 `}`
+
+3. Create the basic solution: `node-gyp configure build`
