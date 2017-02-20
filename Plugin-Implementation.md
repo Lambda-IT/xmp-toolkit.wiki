@@ -21,3 +21,7 @@
    * Option 1: Set the python version in npm install: `npm install --python=python2.7`
    * Option 2: Use always python 2.7: `npm config set python python2.7`
 
+# Links
+https://github.com/nodejs/node-gyp
+
+
