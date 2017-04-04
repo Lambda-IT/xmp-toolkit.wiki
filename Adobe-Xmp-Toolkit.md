@@ -2,7 +2,7 @@
 ## Links
 https://www.adobe.com/devnet/xmp.html
 ## Build
-Helpfile: XMPProgrammersGuide.pdf
+Helpfile: [XMPProgrammersGuide](https://www.adobe.com/content/dam/Adobe/en/devnet/xmp/pdfs/XMP-FileInfo-SDK-Overview.pdf)
 
 ### Windows
 
