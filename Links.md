@@ -1,5 +1,8 @@
 # Node.js Addon Development
 
+## Documentations
+* https://github.com/nodejs/node-gyp
+
 ## Books
 * http://scottfrees.com/ebooks/nodecpp/
 
